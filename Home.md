@@ -14,3 +14,14 @@ en daarnaast nog verscheidene libraries die ik van het internet heb opgeduikeld,
 * Adafruit_LEDBackPack
 * Adafruit_GFX
 
+
+De belautomaat-hardware gebruikt:
+    * 7-sec LED 
+    * 16*2 LCD (Benselectronics GO5)
+    * 3*4 phonestyle I2C keypad
+    * 4 menuknoppen
+    * RTC DS3231
+    * active buzzer 
+    * relais board
+
+
