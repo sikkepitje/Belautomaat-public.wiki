@@ -16,12 +16,12 @@ en daarnaast nog verscheidene libraries die ik van het internet heb opgeduikeld,
 
 
 De belautomaat-hardware gebruikt:
-    * 7-sec LED 
-    * 16*2 LCD (Benselectronics GO5)
-    * 3*4 phonestyle I2C keypad
-    * 4 menuknoppen
-    * RTC DS3231
-    * active buzzer 
-    * relais board
+* 4-cijferig 7-segment LED 
+* 16*2 LCD (Benselectronics GO5)
+* 3*4 phonestyle I2C keypad
+* 4 menuknoppen
+* RTC DS3231
+* active buzzer 
+* 4-kanaal relais board
 
 
